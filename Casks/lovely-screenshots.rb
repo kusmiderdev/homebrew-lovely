@@ -1,6 +1,6 @@
 cask "lovely-screenshots" do
-  version "0.6.3"
-  sha256 "2b693cfb5ef145adc3bf31df06f7ceb91de868025ee68e978007a63ed11b6f1d"
+  version "0.6.4"
+  sha256 "1f63f840a963ef0b7173e265323fcc72ee27d0bbfde71c3596c2018b8bdf3e2f"
 
   url "https://github.com/kusmiderdev/lovely-screenshots-releases/releases/download/v#{version}/Lovely-Screenshots-#{version}.zip"
   name "Lovely Screenshots"
